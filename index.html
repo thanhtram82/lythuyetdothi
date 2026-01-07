@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chuyên đề Toán 11 - Lý Thuyết Đồ Thị</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      body { font-family: 'Inter', sans-serif; }
+      
+      /* Modern Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #94a3b8;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #64748b;
+      }
+
+      /* MathJax Scaling */
+      mjx-container {
+        font-size: 110% !important;
+      }
+
+      /* App Background Pattern */
+      .bg-math-grid {
+        background-color: #f8fafc; /* Slate-50 */
+        background-image: 
+          linear-gradient(to right, rgba(59, 130, 246, 0.05) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+        background-size: 40px 40px;
+        background-attachment: fixed;
+      }
+
+      /* Component Grid Pattern (Graph Visualizer) */
+      .bg-component-grid {
+        background-color: #ffffff;
+        background-image: 
+          linear-gradient(to right, rgba(203, 213, 225, 0.3) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(203, 213, 225, 0.3) 1px, transparent 1px);
+        background-size: 20px 20px;
+      }
+      
+      /* Subtle animated gradient overlay */
+      .bg-gradient-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(circle at top right, rgba(99, 102, 241, 0.15), transparent 40%),
+                    radial-gradient(circle at bottom left, rgba(20, 184, 166, 0.15), transparent 40%);
+        pointer-events: none;
+        z-index: -1;
+      }
+    </style>
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+          processEscapes: true
+        },
+        svg: {
+          fontCache: 'global'
+        }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+  <link rel="stylesheet" href="/index.css">
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "@google/genai": "https://esm.sh/@google/genai@^1.33.0",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "lucide-react": "https://esm.sh/lucide-react@^0.561.0"
+      }
+    }
+    </script>
+  <script type="module" crossorigin src="/assets/index-E_A0gcgd.js"></script>
+</head>
+  <body class="bg-math-grid text-slate-800 antialiased selection:bg-blue-200 selection:text-blue-900">
+    <div class="bg-gradient-overlay"></div>
+    <div id="root" class="h-screen flex flex-col"></div>
+  </body>
+</html>
